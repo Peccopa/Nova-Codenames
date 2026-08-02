@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./nova-codenames.webp" width="800" alt="Component Kit cover" />
+</p>
+
 # 🎮 Nova Codenames Game
 
 **Nova Codenames Game** – это многопользовательская игра для подготовки к техническим собеседованиям, где классическая механика Codenames сочетается с проверкой знаний по JavaScript, TypeScript и фронтенду.
